@@ -1,0 +1,25 @@
+# 敏感信息
+config/cookies.txt
+.env
+
+# 输出文件（体积大，不入库）
+output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 临时文件
+.pip_tmp/
+.claude/
